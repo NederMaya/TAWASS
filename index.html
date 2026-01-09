@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAWAS - Amazonía Peruana</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+
+<body>
+
+     
+    <!-- ================= HEADER ================= -->
+<header class="w-full bg-white shadow-md fixed top-0 left-0 z-50">
+  <nav class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+
+    <!-- LOGO + TEXTO -->
+    <div class="flex items-center gap-3">
+      <img
+        src="img/logo-tawas.jpg"
+        alt="Logo TAWAS"
+        class="h-8 sm:h-10 md:h-12 w-auto object-contain"
+      >
+      <span class="text-lg sm:text-xl md:text-2xl font-extrabold text-green-700 tracking-wide">
+        TAWAS
+      </span>
+    </div>
+
+    <!-- MENÚ -->
+    <ul class="hidden md:flex items-center gap-6 text-gray-700 font-medium">
+      <li>
+        <a href="#inicio" class="hover:text-green-600 transition">
+          Inicio
+        </a>
+      </li>
+      <li>
+        <a href="#sobre-nosotros" class="hover:text-green-600 transition">
+          Sobre Nosotros
+        </a>
+      </li>
+      <li>
+        <a href="#areas-accion" class="hover:text-green-600 transition">
+          Proyectos
+        </a>
+      </li>
+      <li>
+        <a href="#contacto" class="hover:text-green-600 transition">
+          Contacto
+        </a>
+      </li>
+    </ul>
+
+    <!-- BOTÓN MENÚ MÓVIL -->
+    <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+      ☰
+    </button>
+
+  </nav>
+
+  <!-- MENÚ MÓVIL -->
+  <div id="menu-mobile" class="hidden md:hidden bg-white border-t">
+    <ul class="flex flex-col text-center py-4 space-y-4 font-medium">
+      <li><a href="#inicio" class="block hover:text-green-600">Inicio</a></li>
+      <li><a href="#sobre-nosotros" class="block hover:text-green-600">Sobre Nosotros</a></li>
+      <li><a href="#areas-accion" class="block hover:text-green-600">Proyectos</a></li>
+      <li><a href="#contacto" class="block hover:text-green-600">Contacto</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ================= SCRIPT MENÚ MÓVIL ================= -->
+<script>
+  const btn = document.getElementById('menu-btn');
+  const menu = document.getElementById('menu-mobile');
+
+  btn.addEventListener('click', () => {
+    menu.classList.toggle('hidden');
+  });
+</script>
+
+
+    <!-- ===================== HERO ===================== -->
+     <main class="pt - 20">
+    <section class="banner inicio" id="inicio">
+         <h1>TAWAS</h1>
+         <p>Desarrollo Sostenible con Identidad Cultural en la Amazonía Peruana</p>
+           <!-- BOTÓN CONOCE MÁS -->
+        <a href="#sobre-nosotros">
+        <button class="btn-cta">Conoce más</button></a>
+    </section>
+   
+
+<!-- ===================== SOBRE NOSOTROS ===================== -->
+<section id="sobre-nosotros" class="sobre-nosotros">
+
+  <div class="sobre-contenido">
+
+    <span class="sobre-etiqueta">Quiénes somos</span>
+
+    <h2 class="sobre-titulo">
+      Comprometidos con la Amazonía y sus pueblos
+    </h2>
+
+    <p class="sobre-descripcion">
+      Somos una asociación civil sin fines de lucro dedicada a contribuir al desarrollo integral
+      y sostenible de las comunidades indígenas de la Amazonía peruana, respetando y promoviendo
+      su identidad cultural.
+    </p>
+
+    <p class="sobre-frase">
+      Trabajamos con vocación, respeto y esperanza para fortalecer a nuestras comunidades.
+    </p>
+
+    <div class="contenedor-cards">
+
+      <!-- MISIÓN -->
+      <div class="card-sobre">
+        <span class="card-icon">🌱</span>
+        <h3>Misión</h3>
+        <p>
+          Contribuir al desarrollo humano, social, medioambiental y educativo de las comunidades
+          indígenas de la Amazonía peruana mediante programas y proyectos que fomenten la
+          participación activa, la preservación cultural y la mejora de la calidad de vida.
+        </p>
+      </div>
+
+      <!-- VISIÓN -->
+      <div class="card-sobre">
+        <span class="card-icon">🌎</span>
+        <h3>Visión</h3>
+        <p>
+          Ser una organización líder en el desarrollo sostenible y la promoción de la identidad
+          cultural de los pueblos indígenas, garantizando bienestar, preservación de tradiciones
+          e iniciativas innovadoras y sostenibles.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- ===================== VALORES ===================== -->
+<section class="valores">
+  <h2 class="titulo-valores"><strong>Nuestro valores</strong></h2>
+  <p class="descripcion-valores">
+    Nuestras acciones se guían por un profundo compromiso con los siguientes principios.
+  </p>
+
+  <div class="valores-grid">
+    <div class="valor-card">
+      <img src="img/respeto.png" alt="Respeto">
+      <h3>Respeto</h3>
+    </div>
+
+    <div class="valor-card">
+      <img src="img/sostenibilidad.png" alt="Sostenibilidad">
+      <h3>Sostenibilidad</h3>
+    </div>
+
+    <div class="valor-card">
+      <img src="img/identidad.png" alt="Identidad Cultural">
+      <h3>Identidad Cultural</h3>
+    </div>
+
+    <div class="valor-card">
+      <img src="img/participacion.png" alt="Participación">
+      <h3>Participación</h3>
+    </div>
+
+    <div class="valor-card">
+      <img src="img/solidaridad.png" alt="Solidaridad">
+      <h3>Solidaridad</h3>
+    </div>
+
+    <div class="valor-card">
+      <img src="img/educacion.png" alt="Educación">
+      <h3>Educación</h3>
+    </div>
+
+    <div class="valor-card">
+      <img src="img/transparencia.png" alt="Transparencia">
+      <h3>Transparencia</h3>
+    </div>
+
+    <div class="valor-card">
+      <img src="img/innovacion.png" alt="Innovación">
+      <h3>Innovación</h3>
+    </div>
+  </div>
+</section>
+
+
+<!-- =============== ÁREA DE ACCIÓN ================= -->
+
+<section id="areas-accion" class="areas-accion">
+  <div class="areas-container">
+
+    <h2 class="areas-title">Nuestras Áreas de Acción</h2>
+    <p class="areas-subtitle">
+      Trabajamos por el desarrollo integral de las comunidades amazónicas a través de acciones
+      humanas, sociales, educativas y ambientales.
+    </p>
+
+    <div class="areas-grid">
+
+      <div class="area-card">
+        <span class="area-tag humano">Humano</span>
+        <h3>Desarrollo Humano</h3>
+        <p>
+          Programas que fortalecen el bienestar, la salud, la nutrición y el crecimiento emocional
+          de las personas.
+        </p>
+      </div>
+
+      <div class="area-card">
+        <span class="area-tag social">Social</span>
+        <h3>Desarrollo Social</h3>
+        <p>
+          Impulsamos la organización comunitaria, la participación ciudadana y la cohesión social.
+        </p>
+      </div>
+
+      <div class="area-card">
+        <span class="area-tag ambiental">Ambiental</span>
+        <h3>Desarrollo Medioambiental</h3>
+        <p>
+          Promovemos la conservación, el uso sostenible de los recursos y la protección de la Amazonía.
+        </p>
+      </div>
+
+      <div class="area-card">
+        <span class="area-tag educativo">Educativo</span>
+        <h3>Desarrollo Educativo</h3>
+        <p>
+          Mejoramos el acceso a la educación y fomentamos la capacitación continua en comunidades indígenas.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- ===================== NUESTROS OBJETIVOS ===================== -->
+<section class="objetivos-premium" id="objetivos">
+  <div class="objetivos-container">
+
+    <span class="objetivos-etiqueta"><strong>Nuestro propósito</span>
+
+    <h2 class="objetivos-titulo">
+      Objetivos que construyen un futuro con identidad
+    </h2>
+
+    <p class="objetivos-subtitulo">
+      Cada uno de nuestros objetivos refleja el compromiso con el desarrollo humano,
+      la cultura y el bienestar de las comunidades amazónicas.
+    </p>
+
+    <div class="objetivos-grid">
+
+      <div class="objetivo-card">
+        <div class="objetivo-icono">A</div>
+        <p>Promover la cultura de paz y el desarrollo humano en todas sus expresiones.</p>
+      </div>
+
+      <div class="objetivo-card">
+        <div class="objetivo-icono">B</div>
+        <p>Diseñar y gestionar proyectos que respondan a las necesidades sociales de la Amazonía.</p>
+      </div>
+
+      <div class="objetivo-card">
+        <div class="objetivo-icono">C</div>
+        <p>Fortalecer las capacidades de las comunidades indígenas en diversos campos del conocimiento.</p>
+      </div>
+
+      <div class="objetivo-card">
+        <div class="objetivo-icono">D</div>
+        <p>Acompañar a las comunidades en la solución de problemas de desarrollo humano.</p>
+      </div>
+
+      <div class="objetivo-card">
+        <div class="objetivo-icono">E</div>
+        <p>Brindar capacitaciones, seminarios y actividades académicas inclusivas.</p>
+      </div>
+
+      <div class="objetivo-card">
+        <div class="objetivo-icono">F</div>
+        <p>Promover cultura, deporte, salud y desarrollo humano mediante proyectos sostenibles.</p>
+      </div>
+
+      <div class="objetivo-card">
+        <div class="objetivo-icono">G</div>
+        <p>Impulsar cooperación entre organizaciones sociales de la Amazonía.</p>
+      </div>
+
+      <div class="objetivo-card">
+        <div class="objetivo-icono">H</div>
+        <p>Establecer alianzas con entidades públicas y privadas para el desarrollo integral.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =============== CONTACTO =============== -->
+<section class="contacto-section" id="contacto">
+
+  <div class="contacto-header">
+    <h2 class="contacto-titulo">Involúcrate</h2>
+    <p class="contacto-subtitulo">
+      Desarrollo sostenible con identidad cultural en la Amazonía Peruana
+    </p>
+  </div>
+
+  <div class="contacto-container">
+
+    <!-- FORMULARIO -->
+    <div class="contacto-form">
+      <h3>Escríbenos</h3>
+
+      <label>Nombre</label>
+      <input type="text" id="nombre" placeholder="Tu nombre completo">
+
+      <label>Correo electrónico</label>
+      <input type="email" id="correo" placeholder="tucorreo@gmail.com">
+
+      <label>Mensaje</label>
+      <textarea id="mensaje" placeholder="Cuéntanos cómo deseas participar"></textarea>
+
+      <button class="btn-enviar" onclick="enviarCorreo()">
+        Enviar mensaje
+      </button>
+    </div>
+
+    <!-- INFORMACIÓN -->
+    <div class="contacto-info">
+
+      <div class="info-card">
+        <span class="icon">📍</span>
+        <div>
+          <h4>Oficina</h4>
+          <p>Pasaje La Paz MZ H LT 03<br>AA.HH Juan Peña Herrera – Valera</p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <span class="icon">📞</span>
+        <div>
+          <h4>Teléfono</h4>
+          <a href="tel:+51944328089">+51 944 328 089</a>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <span class="icon">✉️</span>
+        <div>
+          <h4>Correo</h4>
+          <a href="mailto:tawasdsicap@gmail.com">
+            tawasdsicap@gmail.com
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+    <!-- REDES SOCIALES -->
+     <div class="contacto-redes">
+   <div class="social-icons">
+    <a href="https://wa.me/51987654321?text=Hola%20quiero%20más%20información" class="wa"><i class="fa-brands fa-whatsapp"></i>
+    </a>
+      <a href="https://www.facebook.com/TU_PAGINA_OFICIAL" class="fb"><i class="fa-brands fa-facebook"></i>
+    </a>
+     <a href="https://www.instagram.com/TU_USUARIO" class="ig"><i class="fa-brands fa-instagram"></i>
+    </a>
+</div>
+
+    <footer class="footer">
+        © 2025 TAWAS. Todos los derechos reservados.
+    </footer>
+</section>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</section>
+</main>
+</body>
+</div>
+
+
+
